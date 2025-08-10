@@ -1,0 +1,147 @@
+header{
+background: black;
+text-align: center;
+padding:50px;
+margin:5px;
+}
+
+nav a{
+color:purple;
+text-decoration: none;
+font-size:23px;
+padding:20px;
+}
+
+main h1{
+text-align:center;
+}
+
+main img{
+width:200px;
+height:200px;
+margin-left: 853px;  
+margin-right:853px;  
+border-radius:23px
+
+
+}
+
+body{
+    background: gray;
+   
+}
+
+main{
+    background: white;
+    padding: 20px;
+    margin: 35px;
+}
+
+main img:hover{
+
+transform:scale(1.5);
+
+}
+
+
+
+
+header nav a:hover{
+background: lime
+
+}
+
+
+
+
+.footer_osn{
+background-color: black;
+color: white;
+padding: 20px 0;
+text-align: center;
+}
+
+.footer_content{
+font-size: 20px;
+}
+
+.footer_content a{
+color:white;
+text-decoration:none;
+transition: color 0.5s ease;
+}
+
+.footer_content a:hover{
+    color: aqua;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
